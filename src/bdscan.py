@@ -1,16 +1,22 @@
 class DBSCAN:
     def __init__(self):
         pass
-
-    def clusterize(self, X):
+    
+    def clusterize(self):
         """
         Cluster the data using the DBSCAN algorithm.
-        Returns a list of cluster labels for each data point in X in same order
         """
-        raise NotImplementedError
-    
-    def print_clusters(self, df):
+        raise NotImplementedError("DBSCAN clustering is not implemented yet.")
+        
+    def save(self):
         """
-        Print the clusters and their corresponding songs
+        Save the cluster labels to a CSV file.
         """
-        raise NotImplementedError
+        raise NotImplementedError("DBSCAN save method is not implemented yet.")
+
+    def print_clusters(self):
+        """
+        Cleanly prints songs in clusters.
+        """
+        print("DBSCAN Clusters:")
+        raise NotImplementedError("DBSCAN print_clusters method is not implemented yet.")

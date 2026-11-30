@@ -14,9 +14,10 @@ def main():
     kmeans.print_clusters()
 
     # create instances of DBSCAN, cluster the data, and get the cluster labels
-    # dbscan = DBSCAN()
-    # dbscan_labels = dbscan.clusterize(X)
-    # dbscan.print_clusters(df)
+    dbscan = DBSCAN()
+    dbscan.clusterize()
+    dbscan.save()
+    dbscan.print_clusters()
 
 
 if __name__ == "__main__":
