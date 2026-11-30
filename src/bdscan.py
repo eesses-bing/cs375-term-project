@@ -8,3 +8,9 @@ class DBSCAN:
         Returns a list of cluster labels for each data point in X in same order
         """
         raise NotImplementedError
+    
+    def print_clusters(self, df):
+        """
+        Print the clusters and their corresponding songs
+        """
+        raise NotImplementedError

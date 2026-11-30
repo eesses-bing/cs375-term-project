@@ -1,14 +1,16 @@
 import numpy as np
+import pandas as pd
 from random import sample
 from math import sqrt
 
 class KMeans:
-    def __init__(self, k: int, X: np.ndarray, max_iter: int = 10):
+    def __init__(self, k: int, df: pd.DataFrame, max_iter: int = 10):
         self.k = k
-        self.X = X
+        self.df = df
+        self.X: np.ndarray = df[["tempo", "energy", "danceability", "acousticness", "valence"]].to_numpy()
         self.max_iter = max_iter
         self.centers = None
-        self.cluster_labels = [0] * len(X)
+        self.cluster_labels = [0] * len(self.X)
     
     def distance(self, x1: np.ndarray, x2: np.ndarray) -> float:
         """
@@ -63,8 +65,14 @@ class KMeans:
             
         return self.cluster_labels
         
-                             
-    def print_clusters(self, df):
+    def save(self):
+        """
+        Save the cluster labels to a CSV file.
+        """
+        self.df["cluster"] = self.cluster_labels
+        self.df.to_csv("output/kmeans.csv", index=False)
+
+    def print_clusters(self):
         """
         Cleanly prints songs in clusters.
         """
@@ -73,5 +81,5 @@ class KMeans:
             print(f"Cluster {i+1}:")
             for j, label in enumerate(self.cluster_labels):
                 if label == i:
-                    song = df.iloc[j]
+                    song = self.df.iloc[j]
                     print(f"  {song['title']} - {song['artist']}")
