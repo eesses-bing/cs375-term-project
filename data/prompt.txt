@@ -1,0 +1,28 @@
+I am conducting an academic machine learning experiment comparing K-Means and DBSCAN clustering algorithms for the discovery of implicit musical genres.
+
+I have attached a CSV file containing songs with two columns: `title` and `artist`.
+
+For each song, estimate the following five musical attributes, using your knowledge of the specific song, its instrumentation, production, rhythm, and musical characteristics:
+
+- **tempo**: Estimated tempo in beats per minute (BPM).
+- **energy**: A score between 0 and 1 representing perceived intensity, activity, and loudness.
+- **danceability**: A score between 0 and 1 representing suitability for dancing, considering rhythmic stability, beat strength, and tempo.
+- **acousticness**: A score between 0 and 1 representing the extent to which the song uses acoustic rather than electronic or heavily processed instrumentation.
+- **valence**: A score between 0 and 1 representing musical positivity, where 0 indicates sad, dark, or negative musical qualities and 1 indicates happy, bright, or positive musical qualities.
+
+### Requirements
+
+- Preserve every original row and its ordering.
+- Do not modify the original `title` or `artist` values.
+- Apply consistent scoring criteria across the entire dataset.
+- Round all normalized scores to two decimal places.
+- Do not deliberately distribute songs into predetermined genre clusters.
+- Treat all generated values as estimates, not empirically measured audio features.
+
+### Output
+
+Return a downloadable CSV file named `final_songs.csv` with exactly the following columns:
+
+`title,artist,tempo,energy,danceability,acousticness,valence`
+
+Before returning the file, verify that the row count matches the original dataset.
