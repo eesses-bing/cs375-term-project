@@ -42,7 +42,7 @@ uv sync
 Run the project using:
 
 ```bash
-uv run python main.py
+uv run main.py
 ```
 
 ### Output

@@ -3,7 +3,7 @@ from src.kmeans import KMeans
 from src.bdscan import DBSCAN
 
 def main():
-    # full dataframe with title and artist columns
+    # full dataframe with title, artist, and attributes columns
     df = pd.read_csv("data/final_songs.csv")
     df = df.dropna()
 
