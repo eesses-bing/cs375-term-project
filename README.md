@@ -16,7 +16,7 @@ K-Means partitions the data into _k_ clusters by:
 3. Recalculate centers by taking average of each cluster
 4. Return labels after convergence - or max iterations.
 
-### DBSca
+### DBSCAN
 TODO
 
 ## How to Run
