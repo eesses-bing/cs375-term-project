@@ -17,7 +17,11 @@ K-Means partitions the data into _k_ clusters by:
 4. Return labels after convergence - or max iterations.
 
 ### DBSCAN
-TODO
+1. scale each feature to [0,1] so that tempo doesnt dominate
+2. for each unvisited point, find all neighbors with _eps_(the radius)
+3. if it has fewer then _min_pts_ neihgbors, mark it as noise
+4. othwerise, start a new cluster, and expand it through neighbors that are also dense enough
+5. return labels after all poiints are visited, nouse points are labeled -1
 
 ## How to Run
 ### Prerequisites
