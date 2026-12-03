@@ -16,7 +16,7 @@ def main():
     kmeans.print_clusters()
 
     # create instances of DBSCAN, cluster the data, and get the cluster labels
-    dbscan = DBSCAN()
+    dbscan = DBSCAN(eps=0.14, min_pts = 6, df=df)
     dbscan.clusterize()
     dbscan.save()
     dbscan.print_clusters()
